@@ -128,8 +128,10 @@ erDiagram
 
 ## Demo
 
-> *Video walkthrough & screenshots coming soon.*  
-> Planned showcase clip (~20s): Telegram bot onboarding → key & QR generation → import into VPN client → verified European exit IP & streaming playback.
+![Watari-VPN Live Walkthrough](./assets/demo.gif)
+
+- [Download / Watch Full HD MP4 (`1280×720`, 0.74 MB)](./assets/demo.mp4)  
+  *Walkthrough: `/start` onboarding → key & QR generation → 1-tap copy → subscription plans → multi-platform setup guide & support → Terms of Service. Sensitive keys, QR codes, and personal chats are redacted.*
 
 ---
 
