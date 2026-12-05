@@ -130,8 +130,8 @@ erDiagram
 
 ![Watari-VPN Live Walkthrough](./assets/demo.gif)
 
-- [Download / Watch Full HD MP4 (`1280×720`, 0.74 MB)](./assets/demo.mp4)  
-  *Walkthrough: `/start` onboarding → key & QR generation → 1-tap copy → subscription plans → multi-platform setup guide & support → Terms of Service. Sensitive keys, QR codes, and personal chats are redacted.*
+- [Download / Watch Full HD MP4 (`1280×720`, 0.87 MB)](./assets/demo.mp4)  
+  *Walkthrough: `/start` onboarding → key & QR generation → 1-tap copy → subscription plans → setup guide & support → Terms of Service → live Hiddify connection (`VLESS · TCP · REALITY`, Finland exit & speed test). Sensitive keys, QR codes, and personal chats are redacted.*
 
 ---
 
